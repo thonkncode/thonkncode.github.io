@@ -38,6 +38,14 @@
   github: AkibAzmain
   facebook: akib.azmain.turja.aat
 
+- name: "Wali E Zaman"
+  image: /assets/img/wali.webp
+  description: "IOI 2025 Bronze Medalist"
+  codeforces: walizamanee
+  ioi: 8589
+  github: walizamanee
+  facebook: profile.php?id=61550617895616
+
 - name: "S M A Nahian"
   image: /assets/img/nahian.webp
   description: "IMO 2024 Bronze Medalist"
@@ -74,10 +82,5 @@
   github: mohiuddinsami
   facebook: sm.mohiuddin.sami
 
-- name: "Wali E Zaman"
-  image: /assets/img/wali.webp
-  description: "BdOI 2024 Camper"
-  codeforces: walizamanee
-  github: walizamanee
-  facebook: profile.php?id=61550617895616
+
 
